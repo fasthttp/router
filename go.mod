@@ -1,6 +1,6 @@
 module github.com/fasthttp/router
 
-go 1.24
+go 1.25
 
 require (
 	github.com/savsgio/gotils v0.0.0-20240704082632-aef3928b8a38
@@ -10,5 +10,5 @@ require (
 
 require (
 	github.com/andybalholm/brotli v1.1.1 // indirect
-	github.com/klauspost/compress v1.18.7 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 )
